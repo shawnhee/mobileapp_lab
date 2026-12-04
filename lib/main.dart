@@ -1,6 +1,6 @@
 import 'package:first_lab/screen/home.dart';
 import 'package:flutter/material.dart';
-import "package:first_lab/block.dart";
+import "package:first_lab/components/block.dart";
 
 void main() {
   runApp(const Shawn());
